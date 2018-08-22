@@ -11,7 +11,7 @@
 
 == Team
 - Clement Levallois (architecture, backend code, data wrangling, etc.)
-- you? (front end and co-architecture)
+- you? (front end, co-architecture and more)
 
 == Road map
 0. Listing candidate types of data
