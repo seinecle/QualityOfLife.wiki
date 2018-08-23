@@ -67,7 +67,7 @@ The country would be cut into 1km squares. Each of these squares would get its s
 (why?) These squares would be very precise and country independent. In France, the IRIS geographical unit could have been considered but it's country dependent. Better to have a routine which converts any area into its 1km² equivalents.
 
 === 4. Tech stack / architecture
-The point of using microservices is to [.line-through]#follow the hype# learn this form of architecture, and to allow for better decoupling: project members could develop a new data source in their preferred manner, without having to integrate with my big java codebase.
+The point of using microservices is to pass[<del>follow the hype</del>] learn this form of architecture, and to allow for better decoupling: project members could develop a new data source in their preferred manner, without having to integrate with my big java codebase.
 
 So this would roughly look like:
 
