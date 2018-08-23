@@ -17,7 +17,7 @@
 0. Listing candidate types of data
 1. Identifying key data sources
 2. Defining the key data structures
-3. Defining the tech stack
+3. Defining the architecture / tech stack
 4. Prototyping one data source, textual output.
 5. Prototyping several data sources, textual output.
 6. Developing a map output
@@ -65,3 +65,10 @@ Openstreetmap, Wikipedia, INSEE for France? A real estate agency for rent prices
 
 The country would be cut into 1km squares. Each of these squares would get its synthetic score. Computations would be done in lat / long, so a conversion would be done to get to these 1km squares.
 (why?) These squares would be very precise and country independent. In France, the IRIS geographical unit could have been considered but it's country dependent. Better to have a routine which converts any area into its 1km² equivalents.
+
+=== 4. Tech stack / architecture
+The point of using microservices is to [.line-through]#follow the hype# learn this form of architecture, and to allow for better decoupling: project members could develop a new data source in their preferred manner, without having to integrate with my big java codebase.
+
+So this would roughly look like:
+
+https://docs.google.com/drawings/d/e/2PACX-1vTY6LEFsYutIvDdXGv46apo28Z1msfE34snvbzDbLChMsAk5oA18gZUBligN8pLlOguiOeIwfNXt3BJ/pub?w=1440&h=1080[align="center",title="Tentative 
