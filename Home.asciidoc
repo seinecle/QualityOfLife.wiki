@@ -40,7 +40,7 @@ Like, "air quality in a department". More of it is always better, less is always
 Other variables of this type would be "sunny days / per year", "number of rentals with gardens in the area", "surface of parks in the area", etc.
 
 ==== b. Points of interest (POI) at a given location
-Like, "an hospital situated at these geo coordinates". Rather than averaging the number of hospitals in a given district and taking this number as an average, a better approach would be to treat each hospital as a POI and applying a decreasing quality of life with the distance, maybe with thresholds. Like: anything at < 5km from an hospital -> 100, then 80, the 60... or just a linear decrease.
+Like, "an hospital situated at these geo coordinates". Rather than averaging the number of hospitals in a given district and taking this number, a better approach would be to treat each hospital as a POI and applying a decreasing quality of life with the distance, maybe with thresholds. Like: anything at < 5km from an hospital -> 100, then 80, the 60... or just a linear decrease.
 
 
 [start=2]
@@ -74,3 +74,11 @@ So this would roughly look like:
 ++++
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTY6LEFsYutIvDdXGv46apo28Z1msfE34snvbzDbLChMsAk5oA18gZUBligN8pLlOguiOeIwfNXt3BJ/pub?w=960&amp;h=720">
 ++++
+
+Or maybe better:
+
+++++
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTQeVIIqOL1AZkwOHSx6rkaAj6czXHEPDF--pbcF2KcwdtAtcWnygbWe9sUNQAKbQWuBI9ODV4-7l8X/pub?w=1437&amp;h=1219">
+++++
+
+(this second solution would decouple even more the data collection from the data processing, the servers would not interface directly). The main contract for all apps would be to read / write according to the schema of the database.
