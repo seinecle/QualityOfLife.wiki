@@ -40,7 +40,7 @@ Like, "air quality in a department". More of it is always better, less is always
 Other variables of this type would be "sunny days / per year", "number of rentals with gardens in the area", "surface of parks in the area", etc.
 
 ==== b. Points of interest (POI) at a given location
-Like, "an hospital situated at these geo coordinates". Rather than averaging the number of hospitals in a given district and taking this number, a better approach would be to treat each hospital as a POI and applying a decreasing quality of life with the distance, maybe with thresholds. Like: anything at < 5km from an hospital -> 100, then 80, the 60... or just a linear decrease.
+Like, "an hospital situated at these geo coordinates". Rather than averaging the number of hospitals in a given district and taking this number, a better approach would be to treat each hospital as a POI and applying a decreasing quality of life with the distance, maybe with thresholds. Like: anything at < 5km from an hospital -> 100, then 80, the 60... or just a continuous decrease.
 
 
 [start=2]
