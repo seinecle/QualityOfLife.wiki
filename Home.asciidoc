@@ -8,6 +8,21 @@
 - Creating an API and a geographical map of the places where quality of life is the best.
 - What is a good quality of life depends on the user's choice of parameters.
 
+== Similar apps
+
+==== by Xkcd's ;-)
+
+image::https://imgs.xkcd.com/comics/temperature_preferences.png[align="center", title="as found by @Totetmatt"]
+
+==== https://nomadlist[Nomadlist] and https://hoodmap.com[Hoodmap] by https://mobile.twitter.com/levelsio[@levelsio]
+
+image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHl2MmCoQBUO8FsRMmMZfu0h6Bv-hO3n2__egQLD4HIkm_jYEaA[align="center", title="Nomadslist"]
+
+image::
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuaK-BfivXz7GlRVHpdOZqT17IlkSaVHFceaTi1CNO5mgP2GSM[align="center", title="Hoodmap"]
+
+
+
 == Use cases
 
 - ranking of best cities to live in
