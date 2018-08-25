@@ -16,10 +16,9 @@ image::https://imgs.xkcd.com/comics/temperature_preferences.png[align="center", 
 
 ==== b. https://nomadlist[Nomadlist] and https://hoodmap.com[Hoodmap] by https://mobile.twitter.com/levelsio[@levelsio]
 
-image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHl2MmCoQBUO8FsRMmMZfu0h6Bv-hO3n2__egQLD4HIkm_jYEaA[align="center", title="Nomadslist"]
+image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHl2MmCoQBUO8FsRMmMZfu0h6Bv-hO3n2__egQLD4HIkm_jYEaA[align="center", title="Nomadlist"]
 
-image::
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuaK-BfivXz7GlRVHpdOZqT17IlkSaVHFceaTi1CNO5mgP2GSM[align="center", title="Hoodmap"]
+image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuaK-BfivXz7GlRVHpdOZqT17IlkSaVHFceaTi1CNO5mgP2GSM[align="center", title="Hoodmap"]
 
 
 
