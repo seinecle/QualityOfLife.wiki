@@ -77,6 +77,7 @@ Openstreetmap, Wikipedia, INSEE for France? A real estate agency for rent prices
 (why?) These squares would be very precise and country independent. In France, the IRIS geographical unit could have been considered but it's country dependent. Better to have a routine which converts any area into its 1km² equivalents.</del>
 ++++
 Points of interest and regions of interest would be stored as https://en.m.wikipedia.org/wiki/Geohash[geohashes]. This would conveniently deal with:
+
 - storing geo info at different zoom levels, retrieval at a given zoom level, and monitoring of how dense info is at each zoom level (do I have a lot of city wide info? Or lots of street level as well?)
 - enable quick checks of proximity, inclusion, neighborhood (I think...)
 - facilitate conducting geo ops outside of geo dbs if and when necessary
