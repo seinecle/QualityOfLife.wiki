@@ -14,7 +14,7 @@
 
 image::https://imgs.xkcd.com/comics/temperature_preferences.png[align="center", title="as found by @Totetmatt"]
 
-==== b. https://nomadlist[Nomadlist] and https://hoodmap.com[Hoodmap] by https://mobile.twitter.com/levelsio[@levelsio]
+==== b. https://nomadlist.com[Nomadlist] and https://hoodmap.com[Hoodmap] by https://mobile.twitter.com/levelsio[@levelsio]
 
 image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHl2MmCoQBUO8FsRMmMZfu0h6Bv-hO3n2__egQLD4HIkm_jYEaA[align="center", title="Nomadlist"]
 
