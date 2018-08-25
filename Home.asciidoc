@@ -72,8 +72,14 @@ Openstreetmap, Wikipedia, INSEE for France? A real estate agency for rent prices
 
 === 3. Defining the key data structures
 
-The country would be cut into 1km squares. Each of these squares would get its synthetic score. Computations would be done in lat / long, so a conversion would be done to get to these 1km squares.
-(why?) These squares would be very precise and country independent. In France, the IRIS geographical unit could have been considered but it's country dependent. Better to have a routine which converts any area into its 1km² equivalents.
+++++
+<del>The country would be cut into 1km squares. Each of these squares would get its synthetic score. Computations would be done in lat / long, so a conversion would be done to get to these 1km squares.
+(why?) These squares would be very precise and country independent. In France, the IRIS geographical unit could have been considered but it's country dependent. Better to have a routine which converts any area into its 1km² equivalents.</del>
+++++
+Points of interest and regions of interest would be stored as https://en.m.wikipedia.org/wiki/Geohash[geohashes]. This would conveniently deal with:
+- storing geo info at different zoom levels, retrieval at a given zoom level, and monitoring of how dense info is at each zoom level (do I have a lot of city wide info? Or lots of street level as well?)
+- enable quick checks of proximity, inclusion, neighborhood (I think...)
+- facilitate conducting geo ops outside of geo dbs if and when necessary
 
 === 4. Tech stack / architecture
 The point of using microservices is to pass:[<del>follow the hype</del>] learn this form of architecture, and to allow for better decoupling: project members could develop a new data source in their preferred manner, without having to integrate with my big java codebase.
