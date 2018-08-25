@@ -15,7 +15,7 @@
 - is your home the best place to live in a 20km radius?
 - heatmap of the quality of life in a given region.
 - given the rent you pay / the price of your place, list of 10 places at same price or cheaper with better quality of life.
-- given your work location, what are the best neighborhoods to love in
+- given your work location, what are the best neighborhoods to live in
 - listing and analysis of the factors boosting the quality of life in your city / place + factors decreasing it.
 
 == Team
