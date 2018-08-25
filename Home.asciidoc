@@ -21,7 +21,7 @@
 4. Prototyping one data source, textual output.
 5. Prototyping several data sources, textual output.
 6. Developing a map output
-7. ...?
+7. Useful links
 
 
 == Thoughts
@@ -82,3 +82,9 @@ Or maybe better:
 ++++
 
 (this second solution would decouple even more the data collection from the data processing, the servers would not interface directly). The main contract for all apps would be to read / write according to the schema of the database.
+
+=== 8. Useful links
+==== a. Geohash stuff
+https://github.com/astrapi69/jgeohash[jgeohash]
+
+https://github.com/davidmoten/geo/blob/master/README.md[Geo]
