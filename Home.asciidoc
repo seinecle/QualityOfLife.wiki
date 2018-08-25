@@ -8,6 +8,15 @@
 - Creating an API and a geographical map of the places where quality of life is the best.
 - What is a good quality of life depends on the user's choice of parameters.
 
+== Use cases
+
+- ranking of best cities to live in
+- how does your city rank?
+- is your home the best place to live in a 20km radius?
+- heatmap of the quality of life in a given region.
+- given the rent you pay / the price of your place, list of 10 places at same price or cheaper with better quality of life.
+- given your work location, what are the best neighborhoods to love in
+- listing and analysis of the factors boosting the quality of life in your city / place + factors decreasing it.
 
 == Team
 - Clement Levallois (architecture, backend code, data wrangling, etc.)
