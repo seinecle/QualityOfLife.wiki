@@ -105,6 +105,11 @@ https://github.com/astrapi69/jgeohash[jgeohash]
 
 https://github.com/davidmoten/geo/blob/master/README.md[Geo]
 
+==== b. DBs with GIS capabilities (including Geohashing)
+https://redis.io/commands/geohash[Redis commands for GIS]
+
+https://postgis.net/[PostGIS]
+
 == Similar apps
 
 ==== a. by Xkcd's ;-)
