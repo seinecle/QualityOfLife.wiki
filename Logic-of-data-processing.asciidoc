@@ -1,0 +1,3 @@
+Thoughts on data processing:
+
+image::https://docs.google.com/drawings/d/e/2PACX-1vT93m7ihv-x7EAouKBNRKoCqWZLoSkERtS22IGmtj2--JkJEPSY2uLjd5X8oAs7QSL68rmg60iig-GP/pub?w=1461&h=1447[align="center",title="Two tables playing a role in data processing"]
