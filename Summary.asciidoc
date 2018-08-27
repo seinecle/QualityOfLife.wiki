@@ -99,6 +99,8 @@ Or maybe better:
 
 (this second solution would decouple even more the data collection from the data processing, the servers would not interface directly). The main contract for all apps would be to read / write according to the schema of the database.
 
+Further elaboration on data structure and processing: https://github.com/seinecle/QualityOfLife/wiki/Logic-of-data-processing[here].
+
 === 8. Useful links
 ==== a. Geohash stuff
 https://github.com/astrapi69/jgeohash[jgeohash]
