@@ -5,3 +5,7 @@ Initial thoughts on data processing:
 - the algorithm processing the data would run on the main server.
 
 image::https://docs.google.com/drawings/d/e/2PACX-1vT93m7ihv-x7EAouKBNRKoCqWZLoSkERtS22IGmtj2--JkJEPSY2uLjd5X8oAs7QSL68rmg60iig-GP/pub?w=1461&h=1447[align="center",title="Two tables playing a role in data processing"]
+
+
+>> Most of data will be timeseries, at one point a `date` is needed.
+>> Maybe a "Zoom" / "Scale" index on the data to limit the display or have different display from the same data at different map zoom scale ?
