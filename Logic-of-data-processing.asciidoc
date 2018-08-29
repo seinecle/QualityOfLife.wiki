@@ -1,6 +1,6 @@
 Initial thoughts on data processing:
 
-- the two tables below would sit on the server nurtured by the API calls of independent micro services (https://github.com/seinecle/QualityOfLife/wiki#4-tech-stack--architecture[see here])
+- the two tables below would sit on the server nurtured by the API calls of independent micro services (https://github.com/seinecle/QualityOfLife/wiki/Summary#4-tech-stack--architecture[see here])
 
 - the algorithm processing the data would run on the main server.
 
