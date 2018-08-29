@@ -8,6 +8,17 @@ image::https://docs.google.com/drawings/d/e/2PACX-1vT93m7ihv-x7EAouKBNRKoCqWZLoS
 
 ---
 
->> Most of data will be timeseries, at one point a `date` is needed.
+=== Procedure for computing a map of quality of life:
+Iterate through the POIs in the db. For each POI:
 
->> Maybe a "Zoom" / "Scale" index on the data to limit the display or have different display from the same data at different map zoom scale ?
+a. Retrieve the associated classes (say: “health care facility” is retrieved for an hospital)
+b. Apply the the behavior of the class. The behavior is simply some code contained in a method bearing the name of the behavior, such as “continuousRadiusDecrease”. The POI’s attributes are passed as parameters to the method. The code implements the logic suggested by the name of the method.
+c. As a result, each geohash covered or influenced by a POI gets a score of “Quality of Life”. A geohash impacted by several POIs cumulates the scores.
+
+=== Issues remaining:
+
+a. If the POI’s attributes are passed as arguments to the method applying the behavior, there should be a minimum of standardization of the attributes’ names for the method to recognize them. Solution: I hope this can be solved by maintaining a mapping of the most common attributes’ names to single denominations (a poor person’s ETL).
+b. user preferences are still not taken into account. A start would be to maintain another mapping from ‘user preferences in natural language” to “Categories”. A POI’s behavior is computed only if the Class listed in its attributes has a Category corresponding to a preference expressed by the user.
+c. How to store and manage data sources like: ‘average air quality index in Rhône Alpes region is 65”? ...
+d. Most of data will be timeseries, at one point a `date` is needed.
+e. Maybe a "Zoom" / "Scale" index on the data to limit the display or have different display from the same data at different map zoom scale ?
