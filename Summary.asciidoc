@@ -4,7 +4,7 @@
 :Date:      08/22/2018
 :Revision:  0.1
 
-== An app should correspond to a problem we face. What problem do you face?
+== An app should solve a problem faced by the authors of the app. What problem do you face?
 I work in Ecully, near Lyon, with frequent travel by train to Paris. My wife works in Saint-Etienne, 60km from Ecully. Where would it be most comfortable for us to live? Saint Etienne, Ecully, Lyon, somewhere in the middle?
 
 image::https://i.imgur.com/NMZ71qy.jpg[align="center", title="Saint Etienne to Ecully google map"]
