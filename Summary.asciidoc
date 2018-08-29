@@ -44,13 +44,11 @@ Besides commuting time, the answer will depend on many preferences we have: pric
 4. Prototyping one data source, textual output.
 5. Prototyping several data sources, textual output.
 6. Developing a map output
-7. Useful links
-
 
 == Thoughts
 
 === 1. Listing candidate types of data
-Note:
+Notes:
 
 - some of these variables would be selected by the user
 - others would depend on its selected "lifestyle" (urban, countryside, "lives near a coast" ...)
@@ -59,7 +57,8 @@ Note:
 There are several types of variables to consider:
 
 ==== a. variables recorded for an area (department, city...)
-Like, "air quality in a department". More of it is always better, less is always worse.
+Like, "air quality in a department".
+
 Other variables of this type would be "sunny days / per year", "number of rentals with gardens in the area", "surface of parks in the area", etc.
 
 ==== b. Points of interest (POI) at a given location
@@ -77,7 +76,7 @@ These variables would cause a decrease of quality of life right next to them, bu
 ==== d. What about rent / property prices ?
 I think it would be a mistake to build rent in the model, because the users will have different purchasing powers which can't be averaged. Paris would be always shown as "too expensive for rent", when some users can actually afford an expensive rent and are ready to consider Paris.
 
-So, something like "max rent you can afford" + "min square metters you need to live" would be two questions to ask before the results are computed.
+So, something like "max rent you can afford" + "min square meters you need to live" would be two questions to ask before the results are computed.
 
 
 === 2. Identifying key data sources
@@ -115,13 +114,13 @@ Or maybe better:
 
 Further elaboration on data structure and processing: https://github.com/seinecle/QualityOfLife/wiki/Logic-of-data-processing[here].
 
-=== 8. Useful links
-==== a. Geohash stuff
+== Useful links
+=== a. Geohash stuff
 https://github.com/astrapi69/jgeohash[jgeohash]
 
 https://github.com/davidmoten/geo/blob/master/README.md[Geo]
 
-==== b. DBs with GIS capabilities (including Geohashing)
+=== b. DBs with GIS capabilities (including Geohashing)
 https://redis.io/commands/geohash[Redis commands for GIS]
 
 https://postgis.net/[PostGIS]
