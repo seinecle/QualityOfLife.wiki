@@ -7,7 +7,12 @@
 == An app should solve a problem faced by the authors of the app. What problem do you face?
 I work in Ecully, near Lyon, with frequent travel by train to Paris. My wife works in Saint-Etienne, 60km from Ecully. Where would it be most comfortable for us to live? Saint Etienne, Ecully, Lyon, somewhere in the middle?
 
+{nbsp} +
+
 image::https://i.imgur.com/NMZ71qy.jpg[align="center", title="Saint Etienne to Ecully google map"]
+
+{nbsp} +
+{nbsp} +
 
 Besides commuting time, the answer will depend many preferences we have: price of rent we can afford, air pollution (we have a kid with asthma), proximity to services, parks and cultural activities, quality of schools, .. The usual real estate search engines just never cover all this. So we are left to fiddle as we can, looking at maps and real estate websites, discussing with friends and neighbours, but never with a real clue.
 
