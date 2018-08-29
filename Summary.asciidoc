@@ -16,7 +16,7 @@ image::https://i.imgur.com/NMZ71qy.jpg[align="center", title="Saint Etienne to E
 
 Besides commuting time, the answer will depend many preferences we have: price of rent we can afford, air pollution (we have a kid with asthma), proximity to services, parks and cultural activities, quality of schools ... *The usual real estate search engines just never cover all this*. So we are left to fiddle as we can, looking at maps and real estate websites, discussing with friends and neighbours, but never with a real clue.
 
-_*Quality of life is for households like us who'd like better information on where they could find the best place to live!*_
+*_Quality of life is for households like us who'd like better information on where they could find the best place to live!_*
 
 == Goal
 - Creating a geographical map of the places where quality of life is the best.
