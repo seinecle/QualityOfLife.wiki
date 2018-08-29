@@ -4,8 +4,17 @@
 :Date:      08/22/2018
 :Revision:  0.1
 
+== An app should correspond to a problem we face. What problem do you face?
+I work in Ecully, near Lyon, with frequent travel by train to Paris. My wife works in Saint-Etienne, 60km from Ecully. Where would it be most comfortable for us to live? Saint Etienne, Ecully, Lyon, somewhere in the middle?
+
+image::https://imgur.com/a/UYVVzVM[align="center", title="Saint Etienne to Ecully google map"]
+
+Besides commuting time, the answer will depend many preferences we have: price of rent we can afford, air pollution (we have a kid with asthma), proximity to services, parks and cultural activities, quality of schools, .. The usual real estate search engines just never cover all this. So we are left to fiddle as we can, looking at maps and real estate websites, discussing with friends and neighbours, but never with a real clue.
+
+Quality of life is for households like us who'd like better information on where they could find the best place to live!
+
 == Goal
-- Creating an API and a geographical map of the places where quality of life is the best.
+- Creating a geographical map of the places where quality of life is the best.
 - What is a good quality of life depends on the user's choice of parameters.
 
 == Use cases
