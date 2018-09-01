@@ -20,5 +20,11 @@ This is quite close to our project, at the scale of a city. The difference would
 
 Project from 2017. Seems abandoned. City comparisons at country level.
 
+== e. https://teleport.org/[Teleport]
+
+Like https://nomadlist.com[Nomadlist], but just compare the two to get an impression.
+
+
+
 
 
