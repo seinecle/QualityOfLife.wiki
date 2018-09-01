@@ -20,16 +20,16 @@ __[suggestion: each of these issues could take the form of https://github.com/se
 
 a. If the POI’s attributes are passed as arguments to the method applying the behavior, there should be a minimum of standardization of the attributes’ names for the method to recognize them. Solution: I hope this can be solved by maintaining a mapping of the most common attributes’ names to single denominations (a poor person’s ETL).
 b. user preferences are still not taken into account. A start would be to maintain another mapping from ‘user preferences in natural language” to “Categories”. A POI’s behavior is computed only if the Class listed in its attributes has a Category corresponding to a preference expressed by the user.
-+++
+++++
 <del>
 c. How to store and manage data sources like: ‘average air quality index in Rhône Alpes region is 65”? *This issue corresponds to a broad category of data sources. I think it deserves a data processing chain of its own (different from the one described above), because the logic is quite different.*
 </del>
-+++
+++++
 -> The service retrieving the data source must return a bounding box (boundaries of the Rhône Alpes department, expressed as a set of long / lat coordinates). It passes this to a service converting this bounding box in a series of corresponding geohashes (either this service exists as a lib / api, or it needs to be created). The result of this conversion is then stored.
 d. Most of data will be timeseries, at one point a `date` is needed.
-+++
+++++
 <del>
 e. Maybe a "Zoom" / "Scale" index on the data to limit the display or have different display from the same data at different map zoom scale ?
 </del>
-+++
+++++
 The zoom level of a given measurement and its display can be handled at computation time, not at data collection time.
