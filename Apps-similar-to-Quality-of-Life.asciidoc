@@ -11,7 +11,7 @@ image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHl2MmCoQBUO8FsRMm
 image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuaK-BfivXz7GlRVHpdOZqT17IlkSaVHFceaTi1CNO5mgP2GSM[align="center", title="Hoodmaps"]
 
 == c. https://mcmap.org/qol/#11/[Charlotte/Mecklenburg Quality of Life Explorer]
-https://i.imgur.com/J6pfRSP.jpg[align="center", title="Charlotte/Mecklenburg Quality of Life Explorer"]
+image::https://i.imgur.com/J6pfRSP.jpg[align="center", title="Charlotte/Mecklenburg Quality of Life Explorer"]
 
 This is quite close, at the scale of a city. The difference would be that this app is about reporting, while QoF would let the user build its own agregates based on its preferences - and at the country level.
 
