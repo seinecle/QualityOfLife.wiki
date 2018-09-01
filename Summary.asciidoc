@@ -106,11 +106,9 @@ So this would roughly look like:
 
 Or maybe better:
 
-++++
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTQeVIIqOL1AZkwOHSx6rkaAj6czXHEPDF--pbcF2KcwdtAtcWnygbWe9sUNQAKbQWuBI9ODV4-7l8X/pub?w=1437&amp;h=1219">
-++++
+image::https://docs.google.com/drawings/d/e/2PACX-1vQFMswCHXLXhiOtgnmHa1fvmIAaYe2LGQZhgsAtXicasKlzIRW-RRzMt-WPG2mIdPjSk-CsStI6GXzV/pub?w=1419&h=1576[align="center",title="Second version"]
 
-(this second solution would decouple even more the data collection from the data processing, the servers would not interface directly). The main contract for all apps would be to read / write according to the schema of the database.
+(this second solution would decouple even more the data collection from the data processing, the servers would not interface directly).
 
 Further elaboration on data structure and processing: https://github.com/seinecle/QualityOfLife/wiki/Logic-of-data-processing[here].
 
