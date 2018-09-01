@@ -13,6 +13,12 @@ image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuaK-BfivXz7GlRVHpd
 == c. https://mcmap.org/qol/#11/[Charlotte/Mecklenburg Quality of Life Explorer]
 image::https://i.imgur.com/J6pfRSP.jpg[align="center", title="Charlotte/Mecklenburg Quality of Life Explorer"]
 
-This is quite close, at the scale of a city. The difference would be that this app is about reporting, while QoF would let the user build its own agregates based on its preferences - and at the country level.
+
+This is quite close to our project, at the scale of a city. The difference would be that this app is about reporting, while QoF would let the user build its own QoF measure based on its preferences - and at the level of a country.
+
+== d. https://github.com/FranciscoGutierrez/LifeQualityViz[LifeQualityViz]
+
+Project from 2017. Seems abandoned. City comparisons at country level.
+
 
 
