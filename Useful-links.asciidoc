@@ -16,3 +16,7 @@ https://postgis.net/[PostGIS]
 === d. Isochrones
 
 http://docs.opentripplanner.org/en/latest/Intermediate-Tutorial/[ Open Trip Mapper]
+
+https://transitfeeds.com[Transit feeds]
+
+https://download.geofabrik.de/[OSM downloads]
