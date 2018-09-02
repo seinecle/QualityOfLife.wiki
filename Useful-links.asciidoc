@@ -23,4 +23,4 @@ https://download.geofabrik.de/[OSM downloads]
 
 === e. Other tools for geo
 
-https://github.com/mbloch/mapshaper[Map Shaper is a CLI to convert and do operations on shapefiles, geoJson, topoJson and more]
+https://github.com/mbloch/mapshaper[Map Shaper] is a CLI to convert and do operations on shapefiles, geoJson, topoJson and more
