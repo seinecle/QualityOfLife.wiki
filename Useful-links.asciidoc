@@ -15,8 +15,12 @@ https://postgis.net/[PostGIS]
 
 === d. Isochrones
 
-http://docs.opentripplanner.org/en/latest/Intermediate-Tutorial/[ Open Trip Mapper]
+http://docs.opentripplanner.org/en/latest/Intermediate-Tutorial/[Open Trip Mapper]
 
 https://transitfeeds.com[Transit feeds]
 
 https://download.geofabrik.de/[OSM downloads]
+
+=== e. Other tools for geo
+
+https://github.com/mbloch/mapshaper[Map Shaper is a CLI to convert and do operations on shapefiles, geoJson, topoJson and more]
