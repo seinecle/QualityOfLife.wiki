@@ -1,0 +1,18 @@
+
+== Useful links
+=== a. Geohash stuff
+https://github.com/astrapi69/jgeohash[jgeohash]
+
+https://github.com/davidmoten/geo/blob/master/README.md[Geo]
+
+=== b. Open Location Code by Google
+https://github.com/google/open-location-code[Github repo]
+
+=== c. DBs with GIS capabilities (including Geohashing)
+https://redis.io/commands/geohash[Redis commands for GIS]
+
+https://postgis.net/[PostGIS]
+
+=== d. Isochrones
+
+http://docs.opentripplanner.org/en/latest/Intermediate-Tutorial/[ Open Trip Mapper]
