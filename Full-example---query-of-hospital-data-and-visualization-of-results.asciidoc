@@ -10,4 +10,4 @@
 - Store the geohashes box in a table [schema not described yet, could be a key-value store]
 
 = 3. Draw the results on a map
-- Using (leaflet, ??? I have done zero research here), show the geohashes onto a web map.
+- Using (leaflet, ??? I have done zero research here - please help!), show the geohashes onto a web map.
