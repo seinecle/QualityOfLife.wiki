@@ -1,0 +1,13 @@
+(over a given country)
+
+= 1. Fetch hospitals from Open Street Map
+- Using the OverPass API: https://wiki.openstreetmap.org/wiki/Overpass_API
+- Storing the result in a table that would have the schema described on the left of https://docs.google.com/drawings/d/1fKZbFo2WzgFxBplYl5VTaNueXd-8euD5eaUHQfgOIwQ/edit?usp=sharing[this figure].
+
+= 2. Get an isochrone at "20 minutes" for each hospital
+- Using http://docs.opentripplanner.org/en/latest/Intermediate-Tutorial/[Open Trip Mapper] and only car trips, not public transport.
+- Convert the results (a bounded box) into geohashes covering the area, using https://github.com/davidmoten/geo[Geo]
+- Store the geohashes box in a table [schema not described yet, could be a key-value store]
+
+= 3. Draw the results on a map
+- Using (leaflet, ??? I have done zero research here), show the geohashes onto a web map.
