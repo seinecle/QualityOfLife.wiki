@@ -23,6 +23,10 @@ https://transitfeeds.com[Transit feeds]
 
 https://download.geofabrik.de/[OSM downloads]
 
-=== e. Other tools for geo
+=== e. Other tools for geo data wrangling
 
 https://github.com/mbloch/mapshaper[Map Shaper] is a CLI to convert and do operations on shapefiles, geoJson, topoJson and more
+
+=== f. Web mapping
+
+https://github.com/humangeo/leaflet-dvf[leaflet-dvf], a leaflet plugin to add visual representations on maps (including geohash).
