@@ -10,4 +10,4 @@
 - Store the geohashes box in a table [schema not described yet, could be a key-value store]
 
 = 3. Draw the results on a map
-- Using (leaflet, ??? I have done zero research here - please help!), show the geohashes onto a web map.
+- Using https://github.com/humangeo/leaflet-dvf[leaflet-dvf], show the geohashes onto a web map.
