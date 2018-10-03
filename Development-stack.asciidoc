@@ -13,7 +13,7 @@ One server per service.
 
 == Frontend
 
-https://angular.io/[Angular]. Yes it is a framework... but it will provide clean UI out of the box, I can't do the css myself. The local dev is easy and pushing updates on the server is a simple SCP command (more on that later).
+https://angular.io/[Angular]. Yes it is a framework... but it will provide clean UI out of the box, I can't do the css myself. The local dev is easy and pushing updates on the server is a simple SCP command (more on that later). Angular seems a simple choice, but I used to develop frontends with https://javaee.github.io/javaserverfaces-spec/[JSF] (server-side generated html pages), so that's a big difference.
 
 == Backend
 
