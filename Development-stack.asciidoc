@@ -29,7 +29,7 @@ So, instead of Docker:
 
 1. SCP to move front end files to the server
 2. A series of SCP and SSH commands to send the new versions of backend services to their respective servers, stop current apps and reload the new versions. This is were things usually get boring and dirty. So... 
-3. Automation of SCP and SSH commands via a local Java app, using https://github.com/hierynomus/sshj[SSHJ]. 
+3. Automation of SCP and SSH commands via a local Java app, using https://github.com/hierynomus/sshj[SSHJ]. I think this could be a killer automation step: just have pre written scripts launched for deploying to production. I would also use it to automate the setup of servers, as I always https://seinecle.github.io/linux-security-tutorials/generated-html/step-by-step-guide-en.html[follow the same series of steps].
 
 
 
