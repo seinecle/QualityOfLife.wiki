@@ -1,0 +1,35 @@
+For this project I will try to follow several pieces of advice given by Peter Levels https://makebook.io/[in his book]:
+
+- stay away from complex web frameworks and shiny build tools
+- automate when you can
+- provide a perfect UI / UX to your users
+
+I develop in Java, and I have very little patience when it comes to css and JavaScript. So my stack will look like:
+
+== Servers
+I will use hetzner small virtual servers: 1 core, 2Gb of RAM, 20Fb of disk. 2.95€ / month.
+
+One server per service.
+
+== Frontend
+
+https://angular.io/[Angular]. Yes it is a framework... but it will provide clean UI out of the box, I can't do the css myself. The local dev is easy and pushing updates on the server is a simple SCP command (more on that later).
+
+== Backend
+
+Will use https://www.payara.fish/payara_micro[Payara micro], a lightweight Java app server (70Mb) with no config and still big capabilities. It is a standalone file (!), and you just put your app next to it. https://www.nginx.com/[Nginx] in front of it.
+
+== Deployment
+
+The goal is to get rid of the complex processes I am used to and which is a key reason why I don't maintain my projects: pushing there, updating libraries there, reloading this config file there... arghhh!
+
+I tried Docker which promises "package once, deploy everywhere". But I ended writing long Docker config files and managing subtle diffs between local and remote contexts (like http locally, but https remotely). So in the end Docker was overkill and didn't suppress the config / scripting boilerplate it was supposed to remove.
+
+So, instead of Docker:
+
+1. SCP to move front end files to the server
+2. A series of SCP and SSH commands to send the new versions of backend services to their respective servers, stop current apps and reload the new versions. This is were things usually get boring and dirty. So... 
+3. Automation of SCP and SSH commands via a local Java app, using https://github.com/hierynomus/sshj[SSHJ]. 
+
+
+
