@@ -1,1 +1,3 @@
+v.181021: https://qof.exploreyourdata.com
+
 *v.180917:* https://qof.exploreyourdata.com/Mobile.html
