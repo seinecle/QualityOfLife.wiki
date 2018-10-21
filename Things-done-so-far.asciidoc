@@ -1,0 +1,9 @@
+🍾 Describe plans on this wiki
+
+🍾 Learned the basics of Angular
+
+🍾 Setup automation scripts to ease the deployment of front and back end services
+
+🍾 Created a front page with a map and a feedback form
+
+
