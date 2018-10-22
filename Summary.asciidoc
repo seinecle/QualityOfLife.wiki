@@ -36,14 +36,7 @@ Besides commuting time, the answer will depend on many preferences we have: pric
 - Clement Levallois (architecture, backend code, data wrangling, etc.)
 - you? (front end, co-architecture and more)
 
-== Road map
-0. Listing candidate types of data
-1. Identifying key data sources
-2. Defining the key data structures
-3. Defining the architecture / tech stack
-4. Prototyping one data source, textual output.
-5. Prototyping several data sources, textual output.
-6. Developing a map output
+== https://github.com/seinecle/QualityOfLife/wiki/Things-done-so-far[Things done so far]
 
 == Thoughts
 
