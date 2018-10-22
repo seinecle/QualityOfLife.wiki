@@ -27,5 +27,7 @@ Like https://nomadlist.com[Nomadlist], but just compare the two to get an impres
 == f. https://www.vivrou.com[Vivroù]
 French website not launched yet as of Sept 4, 2018. The promise on the landing page is close to the objectives of QoF. "Vivroù" is phonetic in French for "Vivre où?", which translates in "Live where?"
 
-
+== g. OECD index by https://twitter.com/moritz_stefaner[Moritz Stefaner] et al
+- Country level: http://www.oecdbetterlifeindex.org/#/11111111111
+- Regional level: https://www.oecdregionalwellbeing.org
 
