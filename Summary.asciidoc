@@ -33,8 +33,7 @@ Besides commuting time, the answer will depend on many preferences we have: pric
 - listing and analysis of the factors boosting the quality of life in your city / place + factors decreasing it.
 
 == Team
-- Clement Levallois (architecture, backend code, data wrangling, etc.)
-- you? (front end, co-architecture and more)
+- Clement Levallois
 
 == https://github.com/seinecle/QualityOfLife/wiki/Things-done-so-far[Things done so far]
 
