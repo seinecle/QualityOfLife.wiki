@@ -1,4 +1,3 @@
-=== 4. Tech stack / architecture
 The point of using microservices is to pass:[<del>follow the hype</del>] learn this form of architecture, and to allow for better decoupling: project members could develop a new data source in their preferred manner, without having to integrate with my big java codebase.
 
 So this would roughly look like:
