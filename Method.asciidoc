@@ -20,3 +20,5 @@ And he has three pieces of advice I won't follow:
 - ship many products because just a few of them (or one, or none) will eventually be successful. Leave the product when signs show it doesn't take off __I have limited resources and I must say this project is really fun to me - I'll probably stick to it even if it would be reasonable to leave it.__
 - be careful with survivor bias: his projects might have succeeded because of a random combination of factors, not because of the specific method he followed to develop them. __I'll just assume his method favors success.__
 - do things quickly (like, ship a beta of a product in 3 months max). __ Quality of Life remains a side project for me, not my day job. I choose to do develop it precisely and carefully, at the cost of being very slow.__
+
+*Curious about what my project is about? Check out the other pages of this wiki!*
