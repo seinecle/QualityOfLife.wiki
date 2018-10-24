@@ -1,14 +1,14 @@
 In this project I'll follow the boostrapping approach to creating a startup.
-"Bootstrapping" means the project is as self-made as possible. I choose an extreme version of bootstrapping, by https://levels.io/[Peter Levels]:
+"Bootstrapping" means the project is as self-made as possible. I choose an extreme version of bootstrapping, by https://levels.io/[Pieter Levels]:
 
 - no external funding
 - team of one person
 - as little delegation as possible: I'll create the front, back, do the sysadmin, promotion, etc.
 - no dependency on an incubator or coworking space
 
-This seems like absurdly limiting, but Peter Levels makes a very good case for this approach. That's the way he built a series of successful products, and he explained this method convincingly https://makebook.io/[in his book] (and tweets).
+This seems like absurdly limiting, but Pieter Levels makes a very good case for this approach. That's the way he built a series of successful products, and he explained this method convincingly https://makebook.io/[in his book] (and tweets).
 
-Peter has also a series of sound advice I'm going to follow:
+Pieter has also a series of sound advice I'm going to follow:
 
 - automate when possible
 - avoid frameworks
