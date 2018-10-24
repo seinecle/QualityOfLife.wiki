@@ -6,4 +6,5 @@
 
 🍾 Created a front page with a map and a feedback form
 
+🔧 Automate the setup and securization of new servers
 
