@@ -7,7 +7,7 @@ For this project I will try to follow several pieces of advice given by Pieter L
 I develop in Java, and I have very little patience when it comes to css and JavaScript. So my stack will look like:
 
 == Servers
-I will use hetzner small virtual servers: 1 core, 2Gb of RAM, 20Fb of disk. 2.95€ / month.
+I will use hetzner small virtual servers: 1 core, 2Gb of RAM, 20Gb of disk. 2.95€ / month.
 
 One server per service.
 
