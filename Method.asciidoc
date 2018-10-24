@@ -15,7 +15,7 @@ Peter has also a series of sound advice I'm going to follow:
 - prepare your launch carefully (this one is so important and less intuitive than it seems)
 - connect to your users, be honest and open to them
 
-And he has two pieces of advice I won't follow:
+And he has three pieces of advice I won't follow:
 
 - ship many products because just a few of them (or one, or none) will eventually be successful. Leave the product when signs show it doesn't take off __I have limited resources and I must say this project is really fun to me - I'll probably stick to it even if it would be reasonable to leave it.__
 - be careful with survivor bias: his projects might have succeeded because of a random combination of factors, not because of the specific method he followed to develop them. __I'll just assume his method favors success.__
