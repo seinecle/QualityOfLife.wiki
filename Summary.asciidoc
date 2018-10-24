@@ -35,7 +35,7 @@ Besides commuting time, the answer will depend on many preferences we have: pric
 == Team
 - Clement Levallois
 
-== https://github.com/seinecle/QualityOfLife/wiki/Things-done-so-far[Things done so far]
+== https://github.com/seinecle/QualityOfLife/wiki/Things-done-so-far-&-roadmap[Things done so far & roadmap]
 
 == Licence
 
