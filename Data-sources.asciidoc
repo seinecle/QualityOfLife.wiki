@@ -1,4 +1,5 @@
 Notes on data sources:
+
 - some of these variables would be selected by the user
 - others would depend on its selected "lifestyle" (urban, countryside, "lives near a coast" ...)
 - others would be built in the model.
