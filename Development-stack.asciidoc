@@ -1,4 +1,4 @@
-For this project I will try to follow several pieces of advice given by Peter Levels https://makebook.io/[in his book]:
+For this project I will try to follow several pieces of advice given by Pieter Levels https://makebook.io/[in his book]:
 
 - stay away from complex web frameworks and shiny build tools
 - automate when you can
