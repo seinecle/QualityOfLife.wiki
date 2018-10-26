@@ -9,6 +9,8 @@ https://github.com/derrickpelletier/geohash-poly/blob/master/README.md[Geohash-p
 
 https://gis.stackexchange.com/questions/231719/calculating-optimal-geohash-precision-from-bounding-box#231729[optimum geohashes for a bounding box]
 
+https://codepen.io/jthomassie/pen/lvoGe[code snippet with a js function converting geohashes into lat long]
+
 === b. Open Location Code by Google
 https://github.com/google/open-location-code[Github repo]
 
