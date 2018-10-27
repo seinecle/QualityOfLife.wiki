@@ -14,6 +14,8 @@ https://codepen.io/jthomassie/pen/lvoGe[code snippet with a js function converti
 === b. Open Location Code by Google
 https://github.com/google/open-location-code[Github repo]
 
+
+
 === c. DBs with GIS capabilities (including Geohashing)
 https://redis.io/commands/geohash[Redis commands for GIS]
 
@@ -39,6 +41,6 @@ https://github.com/humangeo/leaflet-dvf[leaflet-dvf], a leaflet plugin to add vi
 
 === g. Tutorials
 
-http://maptimeboston.github.io/d3-maptime/#/89[d3 maps]
-https://d3indepth.com/geographic/[d3 in depth for geo]
-
+- http://maptimeboston.github.io/d3-maptime/#/89[d3 maps]
+- https://d3indepth.com/geographic/[d3 in depth for geo]
+- https://github.com/calvinmetcalf/leaflet.demos[demo and tuto on d3 and leaflet]
