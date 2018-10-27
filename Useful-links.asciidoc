@@ -40,4 +40,5 @@ https://github.com/humangeo/leaflet-dvf[leaflet-dvf], a leaflet plugin to add vi
 === g. Tutorials
 
 http://maptimeboston.github.io/d3-maptime/#/89[d3 maps]
+https://d3indepth.com/geographic/[d3 in depth for geo]
 
