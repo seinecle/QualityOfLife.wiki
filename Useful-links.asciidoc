@@ -45,3 +45,4 @@ https://github.com/humangeo/leaflet-dvf[leaflet-dvf], a leaflet plugin to add vi
 - https://d3indepth.com/geographic/[d3 in depth for geo]
 - https://github.com/calvinmetcalf/leaflet.demos[demo and tuto on d3 and leaflet]
 - http://openlayers.org/en/latest/examples/d3.html[d3 x openlayers]
+- https://gist.github.com/bentrm/562ad975d599badf2822[d3 barchart when clicking on openlayers map]
