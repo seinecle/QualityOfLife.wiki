@@ -1,13 +1,16 @@
-🍾 Describe plans on this wiki
+Describe plans on this wiki 🍾
 
-🍾 Learn the basics of Angular
+Learn the basics of Angular 🍾
 
-🍾 Setup automation scripts to ease the deployment of front and back end services
+Setup automation scripts to ease the deployment of front and back end services 🍾
 
-🍾 Create a front page with a map and a feedback form
+Create a front page with a map and a feedback form 🍾
 
-🍾 Automate the setup and securization of new servers
+Automate the setup and securization of new servers 🍾
 
-I am now working on... :
 
-🔧 Learning how to project data on a map with d3 and openlayers
+*I am now working on...*
+
+Learning how to project data on a map with d3 and openlayers 🔧
+   a. Integrating an OpenLayer Map in Angular 🍾
+
