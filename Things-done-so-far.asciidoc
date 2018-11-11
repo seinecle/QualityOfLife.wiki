@@ -12,5 +12,6 @@ Automate the setup and securization of new servers 🍾
 *I am now working on...*
 
 Learning how to project data on a map with d3 and openlayers 🔧
+
    a. Integrating an OpenLayer Map in Angular 🍾
 
